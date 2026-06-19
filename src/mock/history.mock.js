@@ -1,0 +1,26 @@
+export const historyMock = [
+    {
+        id: '1',
+        date: '2026-06-10',
+        time: '11:30 AM',
+        userName: 'Nisha',
+        category: 'Career Guidance',
+        language: 'Hindi',
+        userType: 'returning',
+        title: 'Consultation completed',
+        duration: '18 min',
+        status: 'completed',
+    },
+    {
+        id: '2',
+        date: '2026-06-09',
+        time: '10:15 AM',
+        userName: 'Rahul',
+        category: 'Relationship',
+        language: 'Hindi',
+        userType: 'new',
+        title: 'Relationship Advice',
+        duration: null,
+        status: 'declined',
+    },
+];
